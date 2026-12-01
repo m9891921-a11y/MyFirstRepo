@@ -13,3 +13,4 @@ To learn how to:
 - Edit and update a README file
 ## Lab 8 Update
 This line demonstrates a change committed and pushed using Git.
+This line was added on GitHub for the pull practice.
